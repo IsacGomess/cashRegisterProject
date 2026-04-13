@@ -1,0 +1,118 @@
+:root {
+            --panel-bg: #34495e;
+            --display-bg: #2c3e50;
+            --led-color: #2ecc71;
+            --coin-gold: #f1c40f;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: #ecf0f1;
+            display: flex;
+            justify-content: center;
+            padding-top: 50px;
+        }
+
+        .register {
+            background-color: var(--panel-bg);
+            width: 450px;
+            padding: 25px;
+            border-radius: 10px;
+            box-shadow: 0 15px 30px rgba(0,0,0,0.4);
+            color: white;
+        }
+
+        .main-screen {
+            background-color: var(--display-bg);
+            padding: 15px;
+            border-radius: 5px;
+            text-align: right;
+            margin-bottom: 20px;
+            border: 3px solid #1a252f;
+        }
+
+        .total-label { font-size: 0.8rem; color: #bdc3c7; }
+        .total-value { font-size: 2rem; color: var(--led-color); font-weight: bold; }
+
+        .inventory-section {
+            background: rgba(0,0,0,0.2);
+            padding: 10px;
+            border-radius: 5px;
+            margin-bottom: 20px;
+        }
+
+        .inventory-grid {
+            display: grid;
+            grid-template-columns: repeat(5, 1fr);
+            gap: 5px;
+            text-align: center;
+        }
+
+        .inv-slot input {
+            width: 80%;
+            background: #2c3e50;
+            border: 1px solid #7f8c8d;
+            color: white;
+            text-align: center;
+            border-radius: 3px;
+        }
+
+        .input-area {
+            margin: 20px 0;
+            display: flex;
+            flex-direction: column;
+            gap: 10px;
+        }
+
+        input[type="number"] {
+            padding: 12px;
+            font-size: 1.1rem;
+            border-radius: 5px;
+            border: none;
+        }
+
+        button {
+            background-color: var(--led-color);
+            color: #2c3e50;
+            border: none;
+            padding: 15px;
+            font-weight: bold;
+            font-size: 1rem;
+            cursor: pointer;
+            border-radius: 5px;
+            transition: 0.2s;
+        }
+
+        button:hover { background-color: #27ae60; }
+
+        .drawer {
+            display: grid;
+            grid-template-columns: repeat(5, 1fr);
+            gap: 10px;
+            margin-top: 20px;
+            border-top: 2px solid #2c3e50;
+            padding-top: 20px;
+        }
+
+        .coin-result {
+            background: #1a252f;
+            padding: 10px 5px;
+            border-radius: 5px;
+            text-align: center;
+            border: 1px solid var(--coin-gold);
+        }
+        #change-due{
+            display:none;
+            
+        }
+        .status::before{
+            content:"Status: OPEN";
+            font-weight: normal;
+            color: white;
+        }
+
+        .coin-name { font-size: 0.7rem; color: var(--coin-gold); display: block; }
+        .give-amount { font-size: 1.2rem; font-weight: bold; }
+        
+        .error { color: #e74c3c; font-size: 0.8rem; margin-top: 5px; display: none; }
+

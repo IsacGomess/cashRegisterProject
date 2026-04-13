@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Caixa Registradora Retro</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<div class="register">
+    <input id="purchaseValue" type="number" placeholder="Type the value $"> 
+    <p id="change-due" class="status"> </p>
+    <div class="main-screen">
+        <small>Cash Register Project</small>
+        <div class="total-label">TOTAL</div>
+        <div id="total-value" value="0"  type="number" class="total-value">R$ 00,00</div>
+        <div id="status-msg" class="error">Valor insuficientes no estoque!</div>
+        <div id="cid"></div>
+    </div>
+
+    <div class="inventory-section">
+        <small>Money in the Drawer:</small>
+        <div class="inventory-grid">
+            <div class="inv-slot"><small>100¢</small><br><input type="number" id="stock-10000" value="1"></div>
+            <div class="inv-slot"><small>20¢</small><br><input type="number" id="stock-2000" value="3"></div>
+            <div class="inv-slot"><small>10¢</small><br><input type="number" id="stock-1000" value="2"></div>
+            <div class="inv-slot"><small>05¢</small><br><input type="number" id="stock-500" value="11"></div>
+            <div class="inv-slot"><small>01¢</small><br><input type="number" id="stock-100" value="90"></div>
+            <div class="inv-slot"><small>0.25¢</small><br><input type="number" id="stock-25" value="17"></div>
+            <div class="inv-slot"><small>0.10¢</small><br><input type="number" id="stock-10" value="31"></div>
+            <div class="inv-slot"><small>0.05¢</small><br><input type="number" id="stock-5" value="45"></div>
+            <div class="inv-slot"><small>0.01¢</small><br><input type="number" id="stock-1" value="101"></div>
+        </div>
+    </div>
+
+    <div class="input-area">
+        <label>money received:</label>
+        <input type="number" id="cash" placeholder="Ex: 50.00" step="0.01">
+        <button id="purchase-btn" onclick="processPurchase()">PURCHASE</button>
+    </div>
+
+    <div class="drawer">
+        <div class="coin-result">
+            <span class="coin-name">return - $100</span>
+            <span id="res-10000" class="give-amount">0</span>
+            <small></small>
+        </div>
+        <div class="coin-result">
+            <span class="coin-name">return - $20</span>
+            <span id="res-2000" class="give-amount">0</span>
+            <small></small>
+        </div>
+        <div class="coin-result">
+            <span class="coin-name">return - $10</span>
+            <span id="res-1000" class="give-amount">0</span>
+            <small></small>
+        </div>
+        <div class="coin-result">
+            <span class="coin-name">return - $5</span>
+            <span id="res-500" class="give-amount">0</span>
+            <small></small>
+        </div>
+        <div class="coin-result">
+            <span class="coin-name">return - $1</span>
+            <span id="res-100" class="give-amount">0</span>
+            <small></small>
+        </div>
+        <div class="coin-result">
+            <span class="coin-name">return - $0.25</span>
+            <span id="res-25" class="give-amount">0</span>
+            <small></small>
+        </div>
+        <div class="coin-result">
+            <span class="coin-name">return - $0.10</span>
+            <span id="res-10" class="give-amount">0</span>
+            <small></small>
+        </div>
+        <div class="coin-result">
+            <span class="coin-name">return - $0.05</span>
+            <span id="res-5" class="give-amount">0</span>
+            <small></small>
+        </div>
+        <div class="coin-result">
+            <span class="coin-name">return - $0.01</span>
+            <span id="res-1" class="give-amount">0</span>
+            <small></small>
+        </div>
+    </div>
+</div>
+<script src="./script.js"> </script>
+</body>
+</html>
